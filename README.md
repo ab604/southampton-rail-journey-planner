@@ -177,7 +177,9 @@ matches, to the minute. Reference journeys are in `data/reference/`.
 - **Map tiles need an internet connection.** The basemap is Esri Light Gray
   Canvas Base (vector), used under the Esri Master License Agreement with the
   required "Powered by Esri" attribution.
-- **Licences.** Timetable data comes under the Rail Settlement Plan data
-  licence, station data from NaPTAN (OGL v3) and the NRE Knowledgebase.
-  MapLibre GL JS is BSD-3. Raw and intermediate data are not committed
+- **Licences.** The code in this repository is under the MIT licence (see
+  `LICENSE`). The MIT licence doesn't cover the data. Timetable data comes
+  under the Rail Settlement Plan data licence, station data from NaPTAN
+  (OGL v3) and the NRE Knowledgebase. MapLibre GL JS, bundled into the
+  generated maps, is BSD-3. Raw and intermediate data are not committed
   (`data/raw` and `data/interim` are in `.gitignore`).

@@ -1,0 +1,11 @@
+crs,type,nre_depart,nre_arrive,nre_changes,nre_route
+CDF,direct,09:11,11:46,0,direct
+PNZ,one change,09:15,15:03,1,Reading 10:10/10:29
+MAN,cross-London,09:00,13:19,2,Waterloo; Tube to Euston; 11:13 Euston
+NRW,cross-London,09:00,13:18,2,Waterloo; Tube to Liverpool St; 11:30 Liverpool St
+NCL,cross-London,09:00,14:09,2,Waterloo; Tube to King's Cross; 11:30 King's Cross
+EDB,cross-London,09:00,15:38,2,Waterloo; Tube to King's Cross; 11:30 King's Cross
+HHD,three changes,09:15,15:40,3,Birmingham New St; Crewe; Chester
+INV,cross-London,09:30,20:08,2,Waterloo; Tube to King's Cross; 12:03 King's Cross
+FTW,long distance,10:15,22:06,3,Birmingham Intl; Glasgow Central; Glasgow Queen St
+THS,overnight,11:15,10:59+1,2,Edinburgh; Inverness (overnight); 07:00 Inverness

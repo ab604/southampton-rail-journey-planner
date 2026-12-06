@@ -1,0 +1,189 @@
+station,crs,lat,lon,p25,p50,p75,iqr,ride_p50,ride_min,journeys,changes,final_leg,reachable_minutes,example_0900,example_arrive
+Southampton Airport Parkway,SOA,50.95081542663,-1.36309685087,10.0,14.0,18.0,8.0,7.0,7.0,11,0,RAIL,120,09:00 Southampton Central -> 09:08 Southampton Airport Parkway [SW122600],09:08
+Woolston,WLS,50.89892325866,-1.37705781935,15.0,20.0,27.0,12.0,9.0,9.0,7,0,RAIL,120,09:20 Southampton Central -> 09:29 Woolston [SN585600],09:29
+Brockenhurst,BCU,50.81684095229,-1.57353100271,18.0,22.0,28.0,10.0,14.0,13.0,10,0,RAIL,120,09:06 Southampton Central -> 09:24 Brockenhurst [SW221500],09:24
+Winchester,WIN,51.06721063041,-1.31969992631,21.0,26.0,31.0,10.0,17.0,16.0,7,0,RAIL,120,09:00 Southampton Central -> 09:18 Winchester [SW122600],09:18
+Eastleigh,ESL,50.96925016601,-1.35008445334,20.0,27.0,35.0,15.0,14.5,11.0,6,0,RAIL,120,09:35 Southampton Central -> 09:50 Eastleigh [SW353000],09:50
+Romsey,ROM,50.99252896737,-1.49314348189,19.0,27.0,34.0,15.0,12.0,11.0,5,0,RAIL,120,09:11 Southampton Central -> 09:22 Romsey [GW850200],09:22
+St Denys,SDN,50.9221894338,-1.38775913197,12.0,27.0,39.0,27.0,5.0,5.0,7,0,RAIL,120,09:00 Southampton Central -> 09:08 Southampton Airport Parkway [SW122600] | 09:25 Southampton Airport Parkway -> 09:30 St Denys [SW151900],09:30
+Swanwick,SNW,50.87566987438,-1.265852382,25.0,31.0,36.0,11.0,18.0,18.0,7,0,RAIL,120,09:20 Southampton Central -> 09:38 Swanwick [SN585600],09:38
+Totton,TTN,50.91788117004,-1.48241730657,16.0,31.0,46.0,30.0,5.0,5.0,4,0,RAIL,120,09:06 Southampton Central -> 09:11 Totton [SW221500],09:11
+Millbrook (Hants),MBK,50.91149602682,-1.43384250246,17.0,32.0,47.0,30.0,3.0,3.0,3,0,RAIL,120,09:37 Southampton Central -> 09:40 Millbrook (Hants) [SW151900],09:40
+Swaythling,SWG,50.94114842921,-1.37640858762,22.0,32.0,39.0,17.0,27.0,8.0,5,0,RAIL,120,09:00 Southampton Central -> 09:08 Southampton Airport Parkway [SW122600] | 09:25 Southampton Airport Parkway -> 09:27 Swaythling [SW151900],09:27
+Fareham,FRM,50.85303359642,-1.19203711934,28.0,33.0,37.0,9.0,24.0,21.0,9,0,RAIL,120,09:06 Southampton Central -> 09:27 Fareham [GW840200],09:27
+Redbridge (Hants),RDB,50.91993944461,-1.47015976133,20.0,35.0,50.0,30.0,6.0,6.0,3,0,RAIL,120,09:37 Southampton Central -> 09:43 Redbridge (Hants) [SW151900],09:43
+Ashurst New Forest,ANF,50.88985037948,-1.52663069321,21.0,36.0,51.0,30.0,10.0,10.0,4,0,RAIL,120,09:06 Southampton Central -> 09:16 Ashurst New Forest [SW221500],09:16
+Bitterne,BTE,50.91822082344,-1.37699947064,23.0,38.0,52.0,29.0,9.0,9.0,5,0,RAIL,120,09:28 Southampton Central -> 09:37 Bitterne [SW601700],09:37
+New Milton,NWM,50.75575287076,-1.65781264824,31.0,38.0,47.0,16.0,25.0,21.0,6,0,RAIL,120,09:06 Southampton Central -> 09:34 New Milton [SW221500],09:34
+Cosham,CSA,50.84192411568,-1.06732868373,36.0,41.0,46.0,10.0,32.0,29.0,9,0,RAIL,120,09:06 Southampton Central -> 09:35 Cosham [GW840200],09:35
+Lymington Town,LYT,50.76091220629,-1.53716196819,34.0,41.0,49.0,15.0,26.0,25.0,5,1,RAIL,120,09:25 Southampton Central -> 09:39 Brockenhurst [SW185703] | 09:42 Brockenhurst -> 09:50 Lymington Town [SW401500],09:50
+Bursledon,BUO,50.88368819166,-1.30503222559,34.0,42.0,49.0,15.0,24.0,24.0,5,0,RAIL,120,09:28 Southampton Central -> 09:52 Bursledon [SW601700],09:52
+Hamble,HME,50.87137461464,-1.32916202627,34.0,42.0,49.0,15.0,21.0,21.0,5,0,RAIL,120,09:28 Southampton Central -> 09:49 Hamble [SW601700],09:49
+Netley,NTL,50.8749092475,-1.34190280622,33.0,42.0,49.0,16.0,19.0,19.0,5,0,RAIL,120,09:28 Southampton Central -> 09:47 Netley [SW601700],09:47
+Sholing,SHO,50.89675361626,-1.36491493968,29.0,42.0,49.0,20.0,15.0,15.0,5,0,RAIL,120,09:28 Southampton Central -> 09:43 Sholing [SW601700],09:43
+Lymington Pier,LYP,50.75830045637,-1.52944689116,36.0,43.0,51.0,15.0,28.0,27.0,5,1,RAIL,120,09:25 Southampton Central -> 09:39 Brockenhurst [SW185703] | 09:42 Brockenhurst -> 09:52 Lymington Pier [SW401500],09:52
+Bournemouth,BMH,50.72727332144,-1.86450294675,36.0,44.0,50.0,14.0,37.0,28.0,10,0,RAIL,120,09:06 Southampton Central -> 09:53 Bournemouth [SW221500],09:53
+Basingstoke,BSK,51.26835691303,-1.08726371896,40.0,45.0,52.0,12.0,34.0,32.0,7,0,RAIL,120,09:00 Southampton Central -> 09:35 Basingstoke [SW122600],09:35
+Christchurch,CHR,50.73821415639,-1.78454594311,39.0,45.0,51.0,12.0,37.5,28.0,8,0,RAIL,120,09:06 Southampton Central -> 09:43 Christchurch [SW221500],09:43
+Shawford,SHW,51.02212498649,-1.3277737718,38.0,45.0,53.0,15.0,38.0,24.0,5,0,RAIL,120,09:15 Southampton Central -> 09:32 Winchester [XC312000] | 09:49 Winchester -> 09:53 Shawford [SW221900],09:53
+Pokesdown,POK,50.73108781649,-1.82510204878,43.0,47.0,52.0,9.0,41.0,32.0,8,0,RAIL,120,09:06 Southampton Central -> 09:47 Pokesdown [SW221500],09:47
+Chandlers Ford,CFR,50.98368396021,-1.38517024557,34.0,48.0,63.0,29.0,20.0,20.0,5,0,RAIL,120,09:35 Southampton Central -> 09:55 Chandlers Ford [SW353000],09:55
+Mottisfont & Dunbridge,DBG,51.03392603175,-1.54708477155,33.0,48.0,63.0,30.0,19.0,19.0,3,0,RAIL,120,09:37 Southampton Central -> 09:56 Mottisfont & Dunbridge [SW151900],09:56
+Salisbury,SAL,51.07054839622,-1.80638673642,41.0,48.0,56.0,15.0,30.0,30.0,5,0,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200],09:41
+Portchester,PTC,50.84874977636,-1.12423986778,42.0,50.0,65.0,23.0,29.0,29.0,5,0,RAIL,120,09:20 Southampton Central -> 09:49 Portchester [SN585600],09:49
+Sway,SWY,50.7847030484,-1.60999574562,36.0,51.0,66.0,30.0,25.0,24.0,4,0,RAIL,120,09:06 Southampton Central -> 09:30 Sway [SW221500],09:30
+Dean,DEN,51.04246093432,-1.63486702911,39.0,54.0,69.0,30.0,25.0,25.0,3,0,RAIL,120,09:37 Southampton Central -> 10:02 Dean [SW151900],10:02
+Havant,HAV,50.85442708093,-0.98161142439,47.0,54.0,62.0,15.0,40.0,40.0,5,0,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600],10:00
+Hinton Admiral,HNA,50.75264004204,-1.71412652195,45.0,55.0,62.0,17.0,42.5,33.0,6,0,RAIL,120,09:06 Southampton Central -> 09:39 Hinton Admiral [SW221500],09:39
+Fratton,FTN,50.79633887373,-1.07398266263,50.0,56.0,61.0,11.0,48.0,37.0,7,0,RAIL,120,09:06 Southampton Central -> 09:44 Fratton [GW840200],09:44
+Hilsea,HLS,50.82827660452,-1.05879733035,52.0,57.0,70.0,18.0,48.0,44.0,7,1,RAIL,120,09:06 Southampton Central -> 09:44 Fratton [GW840200] | 09:50 Fratton -> 09:54 Hilsea [SW602400],09:54
+Emsworth,EMS,50.85161431692,-0.9384296638,51.0,58.0,66.0,15.0,44.0,44.0,5,0,RAIL,120,09:20 Southampton Central -> 10:04 Emsworth [SN585600],10:04
+Branksome,BSM,50.72696460406,-1.91975819978,51.0,59.0,68.0,17.0,50.0,38.0,5,0,RAIL,120,09:25 Southampton Central -> 10:15 Branksome [SW185703+SW185702],10:15
+Portsmouth & Southsea,PMS,50.79849536053,-1.09091100881,54.0,60.0,65.0,11.0,52.0,42.0,7,0,RAIL,120,09:06 Southampton Central -> 09:48 Portsmouth & Southsea [GW840200],09:48
+Botley,BOE,50.91645426939,-1.25923637574,48.0,61.0,76.0,28.0,41.0,41.0,4,1,RAIL,120,09:50 Southampton Central -> 10:14 Fareham [SN585700] | 10:24 Fareham -> 10:31 Botley [SW173400],10:31
+Micheldever,MIC,51.18239316309,-1.26067767351,46.0,61.0,75.0,29.0,32.0,31.0,3,1,RAIL,120,09:30 Southampton Central -> 09:47 Winchester [SW180601] | 09:54 Winchester -> 10:02 Micheldever [SW173000],10:02
+Southbourne,SOB,50.84827705495,-0.9081066981,54.0,61.0,69.0,15.0,47.0,47.0,5,0,RAIL,120,09:20 Southampton Central -> 10:07 Southbourne [SN585600],10:07
+Parkstone (Dorset),PKS,50.72297879921,-1.94795647998,54.0,62.0,71.0,17.0,53.0,41.0,5,0,RAIL,120,09:25 Southampton Central -> 10:18 Parkstone (Dorset) [SW185703+SW185702],10:18
+Poole,POO,50.71942804247,-1.98331750258,55.0,62.0,70.0,15.0,50.0,45.0,5,0,RAIL,120,09:25 Southampton Central -> 10:15 Poole [SW185703],10:15
+Hedge End,HDE,50.93231954226,-1.29450331823,50.0,65.0,80.0,30.0,41.0,37.0,4,1,RAIL,120,09:50 Southampton Central -> 10:14 Fareham [SN585700] | 10:24 Fareham -> 10:35 Hedge End [SW173400],10:35
+Portsmouth Harbour,PMH,50.79696235778,-1.10784017919,59.0,66.0,75.0,16.0,58.0,46.0,7,0,RAIL,120,09:06 Southampton Central -> 09:53 Portsmouth Harbour [GW840200],09:53
+Chichester,CCH,50.8320534304,-0.78174886249,61.0,68.0,76.0,15.0,54.0,54.0,5,0,RAIL,120,09:20 Southampton Central -> 10:14 Chichester [SN585600],10:14
+Hamworthy,HAM,50.72519184676,-2.01935696282,60.0,68.0,75.0,15.0,55.0,51.0,5,0,RAIL,120,09:25 Southampton Central -> 10:20 Hamworthy [SW185703],10:20
+Hook,HOK,51.27999823769,-0.96163570677,60.0,68.0,75.0,15.0,61.0,46.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:54 Basingstoke -> 10:01 Hook [SW793000],10:01
+Bramley (Hants),BMY,51.33029324397,-1.06100267378,59.0,69.0,77.0,18.0,60.0,45.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:53 Basingstoke -> 10:00 Bramley (Hants) [GW262700],10:00
+Fleet,FLE,51.29063481118,-0.83080560384,61.0,69.0,84.0,23.0,55.0,52.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:54 Basingstoke -> 10:10 Fleet [SW793000],10:10
+Andover,ADV,51.21154688023,-1.49223291317,64.0,70.0,77.0,13.0,60.0,54.0,7,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:05 Andover [SW143000],10:05
+Winchfield,WNF,51.28495008957,-0.90697732493,64.0,72.0,79.0,15.0,65.0,50.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:54 Basingstoke -> 10:05 Winchfield [SW793000],10:05
+Beaulieu Road,BEU,50.8550485949,-1.50474946667,43.0,73.0,103.0,60.0,14.0,14.0,2,0,RAIL,120,09:56 Southampton Central -> 10:10 Beaulieu Road [SW221700],10:10
+Farnborough (Main),FNB,51.29669220491,-0.75543642474,66.0,74.0,89.0,23.0,60.0,58.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:54 Basingstoke -> 10:15 Farnborough (Main) [SW793000],10:15
+Mortimer,MOR,51.37207866744,-1.03550996916,64.0,74.0,82.0,18.0,65.0,50.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:53 Basingstoke -> 10:05 Mortimer [GW262700],10:05
+Wareham,WRM,50.69288849039,-2.11524649721,68.0,75.0,83.0,15.0,64.0,57.0,5,0,RAIL,120,09:25 Southampton Central -> 10:29 Wareham [SW185703],10:29
+Woking,WOK,51.31846934954,-0.55695962081,62.0,75.0,89.0,27.0,60.0,50.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:57 Basingstoke -> 10:16 Woking [SW142800],10:16
+Barnham,BAA,50.83090652593,-0.63967987064,69.0,76.0,84.0,15.0,62.0,62.0,5,0,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600],10:22
+Grateley,GRT,51.17005913816,-1.62077365113,62.0,77.0,92.0,30.0,48.0,48.0,3,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 09:59 Grateley [SW143000],09:59
+Warminster,WMN,51.2067765844,-2.17673403563,65.0,78.0,90.0,25.0,52.0,51.0,4,0,RAIL,120,09:11 Southampton Central -> 10:03 Warminster [GW850200],10:03
+Reading,RDG,51.45878601669,-0.97184879131,68.0,80.0,89.0,21.0,55.0,51.0,5,0,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000],10:10
+Reading Green Park,RGP,51.426667,-1.001389,70.0,80.0,88.0,18.0,71.0,56.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:53 Basingstoke -> 10:11 Reading Green Park [GW262700],10:11
+Ford,FOD,50.82939380689,-0.57840994816,74.0,81.0,89.0,15.0,67.0,67.0,5,0,RAIL,120,09:20 Southampton Central -> 10:27 Ford [SN585600],10:27
+Brookwood,BKO,51.30375792694,-0.63574781605,74.0,82.0,97.0,23.0,68.0,66.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:54 Basingstoke -> 10:23 Brookwood [SW793000],10:23
+Tisbury,TIS,51.06085300682,-2.07900209367,69.0,84.0,99.0,30.0,55.0,55.0,3,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:06 Tisbury [SW141700],10:06
+Reading West,RDW,51.45550097681,-0.99012928003,74.0,85.0,93.0,19.0,75.0,60.0,5,1,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:53 Basingstoke -> 10:15 Reading West [GW262700],10:15
+West Byfleet,WBY,51.33922574246,-0.50548514862,76.0,86.0,101.0,25.0,72.0,67.0,5,2,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:57 Basingstoke -> 10:16 Woking [SW142800] | 10:22 Woking -> 10:27 West Byfleet [SW102800],10:27
+Whitchurch (Hants),WCH,51.23754419727,-1.33774697478,77.0,86.0,94.0,17.0,64.0,63.0,5,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:14 Whitchurch (Hants) [SW143000],10:14
+Overton,OVR,51.25429374676,-1.25926757016,79.0,87.0,94.0,15.0,70.0,69.0,5,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:20 Overton [SW143000],10:20
+Westbury (Wilts),WSB,51.266986087,-2.19918167923,74.0,87.0,99.0,25.0,61.0,60.0,4,0,RAIL,120,09:11 Southampton Central -> 10:12 Westbury (Wilts) [GW850200],10:12
+Angmering,ANG,50.81657531232,-0.48939393986,81.0,88.0,96.0,15.0,74.0,74.0,5,0,RAIL,120,09:20 Southampton Central -> 10:34 Angmering [SN585600],10:34
+Warblington,WBL,50.8534457655,-0.9671563443,73.0,88.0,103.0,30.0,59.0,59.0,3,1,RAIL,120,09:50 Southampton Central -> 10:30 Havant [SN585700] | 10:47 Havant -> 10:49 Warblington [SN131002],10:49
+Holton Heath,HOL,50.71140854241,-2.07784478,74.0,89.0,104.0,30.0,60.0,60.0,3,0,RAIL,120,09:25 Southampton Central -> 10:25 Holton Heath [SW185703],10:25
+Bognor Regis,BOG,50.78655905574,-0.67617820083,82.0,90.0,97.0,15.0,75.0,75.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:28 Barnham -> 10:35 Bognor Regis [SN623400],10:35
+Clapham Junction,CLJ,51.46418779837,-0.1702789492,83.0,90.0,97.0,14.0,81.0,71.0,7,0,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600],10:11
+Bedhampton,BDH,50.85395672389,-0.99582833048,83.0,91.0,106.0,23.0,70.0,70.0,5,1,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600] | 10:28 Havant -> 10:30 Bedhampton [SW162100],10:30
+Guildford,GLD,51.23697018947,-0.58042495926,76.0,91.0,106.0,30.0,62.0,62.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500],10:32
+Bosham,BOH,50.84274761945,-0.84743114151,84.0,92.0,99.0,15.0,84.0,71.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:30 Barnham -> 10:44 Bosham [SN230303],10:44
+Fishbourne,FSB,50.83905138032,-0.81508415987,85.0,92.0,100.0,15.0,81.0,75.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:30 Barnham -> 10:41 Fishbourne [SN230303],10:41
+Nutbourne,NUT,50.84606954263,-0.88294549027,82.0,92.0,102.0,20.0,88.0,68.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:30 Barnham -> 10:48 Nutbourne [SN230303],10:48
+London Waterloo,WAT,51.50329861354,-0.1131088672,86.0,93.0,100.0,14.0,80.0,77.0,6,0,RAIL,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600],10:20
+Dorchester South,DCH,50.70929190238,-2.43724268083,86.0,94.0,102.0,16.0,84.0,74.0,5,0,RAIL,120,09:25 Southampton Central -> 10:49 Dorchester South [SW185703],10:49
+Gillingham (Dorset),GIL,51.03403440795,-2.27262370413,79.0,94.0,109.0,30.0,66.0,65.0,3,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:17 Gillingham (Dorset) [SW141700],10:17
+Weybridge,WYB,51.36177129108,-0.45773859466,79.0,94.0,109.0,30.0,65.0,65.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:29 Woking -> 10:35 Weybridge [SW793000],10:35
+Trowbridge,TRO,51.31983105563,-2.21433441813,81.0,95.0,108.0,27.0,68.5,67.0,4,0,RAIL,120,09:11 Southampton Central -> 10:20 Trowbridge [GW850200],10:20
+Worthing,WRH,50.81849884171,-0.37617138704,88.0,95.0,103.0,15.0,81.0,81.0,5,0,RAIL,120,09:20 Southampton Central -> 10:41 Worthing [SN585600],10:41
+Farnborough North,FNN,51.30204494075,-0.74302684037,88.0,96.0,111.0,23.0,82.0,80.0,5,2,WALK,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:54 Basingstoke -> 10:15 Farnborough (Main) [SW793000] | 10:20 Farnborough (Main) -> 10:37 Farnborough North (walk),10:37
+Surbiton,SUR,51.39245968937,-0.30395848399,85.0,96.0,111.0,26.0,82.0,75.0,5,2,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:57 Basingstoke -> 10:16 Woking [SW142800] | 10:22 Woking -> 10:37 Surbiton [SW102800],10:37
+Petersfield,PTR,51.00672632102,-0.94113669019,90.0,97.0,105.0,15.0,87.0,79.0,5,1,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600] | 10:34 Havant -> 10:47 Petersfield [SW133200],10:47
+Farncombe,FNC,51.19715384603,-0.60454879566,83.0,98.0,113.0,30.0,69.0,69.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:39 Farncombe [SW162500],10:39
+Goring-by-Sea,GBS,50.8177212217,-0.43308303735,91.0,98.0,106.0,15.0,83.0,83.0,5,1,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600] | 10:09 Havant -> 10:43 Goring-by-Sea [SN591500],10:43
+Rowlands Castle,RLN,50.89217230854,-0.95747066297,83.0,98.0,113.0,30.0,69.0,69.0,3,1,RAIL,120,09:50 Southampton Central -> 10:30 Havant [SN585700] | 10:54 Havant -> 10:59 Rowlands Castle [SW163400],10:59
+Walton-on-Thames,WAL,51.37293107036,-0.41463495928,83.0,98.0,113.0,30.0,69.0,69.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:29 Woking -> 10:39 Walton-on-Thames [SW793000],10:39
+Arundel,ARU,50.84821482762,-0.54617421767,91.0,99.0,106.0,15.0,84.0,84.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:34 Barnham -> 10:44 Arundel [SN130901],10:44
+Byfleet & New Haw,BFN,51.34979664729,-0.48138968791,84.0,99.0,114.0,30.0,70.0,70.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:33 Woking -> 10:40 Byfleet & New Haw [SW752600],10:40
+Lancing,LAC,50.82708327693,-0.32310918715,93.0,100.0,108.0,15.0,86.0,86.0,5,0,RAIL,120,09:20 Southampton Central -> 10:46 Lancing [SN585600],10:46
+Wool,WOO,50.68163782656,-2.22145985797,85.0,100.0,115.0,30.0,71.0,71.0,3,0,RAIL,120,09:25 Southampton Central -> 10:36 Wool [SW185703],10:36
+Bradford-on-Avon,BOA,51.34491417881,-2.25232664173,87.0,101.0,114.0,27.0,74.5,73.0,4,0,RAIL,120,09:11 Southampton Central -> 10:26 Bradford-on-Avon [GW850200],10:26
+Durrington-on-Sea,DUR,50.81752786343,-0.4114686291,93.0,101.0,108.0,15.0,86.0,86.0,5,1,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600] | 10:09 Havant -> 10:46 Durrington-on-Sea [SN591500],10:46
+Godalming,GOD,51.18658662038,-0.61886224833,86.0,101.0,112.0,26.0,102.0,72.0,5,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:42 Godalming [SW162500],10:42
+Tilehurst,TLH,51.47150871875,-1.02981584702,87.0,101.0,116.0,29.0,73.0,70.0,3,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:25 Reading -> 10:29 Tilehurst [GW286500],10:29
+Vauxhall,VXH,51.48618986683,-0.1228894698,97.0,102.0,107.0,10.0,95.0,85.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:25 Vauxhall [SW302400],10:25
+Amberley,AMY,50.89668002212,-0.54199232704,95.0,103.0,110.0,15.0,88.0,88.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:34 Barnham -> 10:48 Amberley [SN130901],10:48
+Ash Vale,AHV,51.2722469404,-0.72164850871,88.0,103.0,118.0,30.0,74.0,74.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:30 Woking -> 10:44 Ash Vale [SW102300],10:44
+Templecombe,TMC,51.00150315584,-2.41772466239,88.0,103.0,118.0,30.0,74.0,74.0,3,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:25 Templecombe [SW141700],10:25
+Shoreham-by-Sea (Sussex),SSE,50.83442737029,-0.27172042417,97.0,104.0,112.0,15.0,90.0,90.0,5,0,RAIL,120,09:20 Southampton Central -> 10:50 Shoreham-by-Sea (Sussex) [SN585600],10:50
+West Worthing,WWO,50.81835392665,-0.39298512411,96.0,104.0,111.0,15.0,89.0,89.0,5,1,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600] | 10:09 Havant -> 10:49 West Worthing [SN591500],10:49
+Wimbledon,WIM,51.42122164726,-0.20637069729,98.0,104.0,110.0,12.0,94.0,88.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:28 Wimbledon [SW832100],10:28
+Haslemere,HSL,51.08864818959,-0.71916256835,97.0,105.0,112.0,15.0,97.0,84.0,5,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:54 Haslemere [SW162500],10:54
+Liphook,LIP,51.0713162218,-0.8002284029,97.0,105.0,114.0,17.0,91.0,90.0,5,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 11:00 Liphook [SW162500],11:00
+Liss,LIS,51.04357107837,-0.89286709515,97.0,105.0,120.0,23.0,96.0,85.0,5,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 11:06 Liss [SW162500],11:06
+Pangbourne,PAN,51.4854014227,-1.09047032092,91.0,105.0,120.0,29.0,77.0,74.0,3,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:25 Reading -> 10:33 Pangbourne [GW286500],10:33
+Didcot Parkway,DID,51.61095435103,-1.24289343271,95.0,106.0,118.0,23.0,81.0,81.0,4,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:25 Reading -> 10:36 Didcot Parkway [GW431900],10:36
+Earlsfield,EAD,51.44233697017,-0.18771485554,100.0,106.0,111.0,11.0,98.0,89.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:26 Clapham Junction -> 10:29 Earlsfield [SW842100],10:29
+Moreton (Dorset),MTN,50.70103073103,-2.31344966512,91.0,106.0,118.0,27.0,78.0,77.0,5,0,RAIL,120,09:25 Southampton Central -> 10:42 Moreton (Dorset) [SW185703],10:42
+Twyford,TWY,51.4755340901,-0.86329254535,97.0,106.0,115.0,18.0,84.0,81.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:33 Reading -> 10:39 Twyford [XR146700],10:39
+Weymouth,WEY,50.61531497368,-2.45422196028,98.0,106.0,115.0,17.0,96.0,85.0,5,0,RAIL,120,09:25 Southampton Central -> 11:01 Weymouth [SW185703],11:01
+Battersea Park,BAK,51.47695975247,-0.14753343958,100.0,107.0,115.0,15.0,95.0,90.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:27 Clapham Junction -> 10:30 Battersea Park [SN562800],10:30
+Blackwater,BAW,51.3315815812,-0.77674093582,99.0,107.0,120.0,21.0,91.0,91.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:24 Reading -> 10:46 Blackwater [GW541600],10:46
+Crowthorne,CRN,51.36672753428,-0.81927331917,97.0,107.0,114.0,17.0,83.0,83.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:24 Reading -> 10:38 Crowthorne [GW541600],10:38
+Dorchester West,DCW,50.71095354207,-2.44254095969,99.0,107.0,115.0,16.0,97.0,87.0,5,1,WALK,120,09:25 Southampton Central -> 10:49 Dorchester South [SW185703] | 10:54 Dorchester South -> 11:02 Dorchester West (walk),11:02
+Esher,ESH,51.3798911037,-0.35333776011,94.0,107.0,122.0,28.0,93.0,82.0,5,3,RAIL,120,09:15 Southampton Central -> 09:48 Basingstoke [XC312000] | 09:57 Basingstoke -> 10:16 Woking [SW142800] | 10:22 Woking -> 10:37 Surbiton [SW102800] | 10:44 Surbiton -> 10:48 Esher [SW752100],10:48
+Sandhurst,SND,51.34693090447,-0.80459048715,99.0,107.0,116.0,17.0,87.0,87.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:24 Reading -> 10:42 Sandhurst [GW541600],10:42
+Southwick,SWK,50.83251623943,-0.23596179586,100.0,107.0,115.0,15.0,93.0,93.0,5,0,RAIL,120,09:20 Southampton Central -> 10:53 Southwick [SN585600],10:53
+Wokingham,WKM,51.41121849935,-0.84254317445,92.0,107.0,115.0,23.0,78.0,78.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:24 Reading -> 10:33 Wokingham [GW541600],10:33
+Aldershot,AHT,51.24641837711,-0.75985979888,93.0,108.0,123.0,30.0,79.0,79.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:30 Woking -> 10:49 Aldershot [SW102300],10:49
+East Worthing,EWR,50.82164517579,-0.35489367408,100.0,108.0,115.0,15.0,94.0,93.0,5,1,RAIL,120,09:20 Southampton Central -> 10:00 Havant [SN585600] | 10:09 Havant -> 10:54 East Worthing [SN591500],10:54
+Hersham,HER,51.37681204638,-0.38995918597,93.0,108.0,123.0,30.0,79.0,79.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:33 Woking -> 10:49 Hersham [SW752600],10:49
+London Road (Guildford),LRD,51.24064971012,-0.56506889443,93.0,108.0,123.0,30.0,79.0,79.0,3,2,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500] | 10:45 Guildford -> 10:49 London Road (Guildford) [SW742800],10:49
+London Victoria,VIC,51.49526139,-0.144540593,101.0,108.0,114.0,13.0,99.0,88.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:29 London Victoria [SN120401],10:29
+Raynes Park,RAY,51.4091734404,-0.2301507749,102.0,108.0,113.0,11.0,99.0,91.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:31 Raynes Park [SW832100],10:31
+Goring & Streatley,GOR,51.52149274982,-1.13304933898,95.0,109.0,124.0,29.0,81.0,78.0,3,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:25 Reading -> 10:37 Goring & Streatley [GW286500],10:37
+London Waterloo East,WAE,51.50407609035,-0.10889808404,102.0,109.0,116.0,14.0,96.0,93.0,6,1,WALK,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600] | 10:35 London Waterloo -> 10:36 London Waterloo East (walk),10:36
+New Malden,NEM,51.40407461689,-0.25593955245,102.0,109.0,116.0,14.0,96.0,94.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:34 New Malden [SW832100],10:34
+Pulborough,PUL,50.95735889379,-0.51655772831,101.0,109.0,116.0,15.0,94.0,94.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:34 Barnham -> 10:54 Pulborough [SN130901],10:54
+Ash,ASH,51.24959731625,-0.71280538722,95.0,110.0,125.0,30.0,81.0,81.0,3,2,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500] | 10:42 Guildford -> 10:51 Ash [GW531200],10:51
+Balham,BAL,51.44322487289,-0.15242441575,103.0,110.0,117.0,14.0,98.0,94.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:28 Clapham Junction -> 10:34 Balham [SN562700],10:34
+Sherborne,SHE,50.94402169786,-2.5130732852,95.0,110.0,125.0,30.0,81.0,81.0,3,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:32 Sherborne [SW141700],10:32
+Earley,EAR,51.44109996027,-0.91798814407,103.0,111.0,118.0,15.0,89.0,89.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:39 Reading -> 10:44 Earley [SW823000],10:44
+Portslade,PLD,50.83568251454,-0.20533641991,104.0,111.0,119.0,15.0,97.0,97.0,5,0,RAIL,120,09:20 Southampton Central -> 10:57 Portslade [SN585600],10:57
+Imperial Wharf,IMW,51.47494909629,-0.18282267716,104.0,112.0,120.0,16.0,98.0,87.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:23 Clapham Junction -> 10:27 Imperial Wharf [LO498100],10:27
+Littlehampton,LIT,50.81010889672,-0.54599474467,105.0,112.0,120.0,15.0,92.0,92.0,5,1,RAIL,120,09:20 Southampton Central -> 10:14 Chichester [SN585600] | 10:33 Chichester -> 10:52 Littlehampton [SN636600],10:52
+Oxford,OXF,51.7534959565,-1.27015339841,98.0,112.0,127.0,29.0,83.0,83.0,3,0,RAIL,120,09:15 Southampton Central -> 10:39 Oxford [XC312000],10:39
+Wandsworth Common,WSW,51.44618482553,-0.16338591242,105.0,112.0,118.0,13.0,98.5,91.0,6,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:28 Clapham Junction -> 10:31 Wandsworth Common [SN562700],10:31
+Bath Spa,BTH,51.37768623236,-2.35701815017,99.0,113.0,124.0,25.0,99.5,85.0,6,0,RAIL,120,09:11 Southampton Central -> 10:38 Bath Spa [GW850200],10:38
+Cholsey,CHO,51.57020231828,-1.15802288568,99.0,113.0,128.0,29.0,85.0,83.0,3,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:25 Reading -> 10:41 Cholsey [GW286500],10:41
+Clandon,CLA,51.26400525735,-0.5027660291,98.0,113.0,128.0,30.0,84.0,84.0,3,2,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500] | 10:45 Guildford -> 10:54 Clandon [SW742800],10:54
+Maidenhead,MAI,51.51866896977,-0.72266044482,104.0,113.0,122.0,18.0,91.0,88.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:33 Reading -> 10:46 Maidenhead [XR146700],10:46
+North Camp,NCM,51.27579486189,-0.73119864698,99.0,113.0,128.0,29.0,99.0,86.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:24 Reading -> 10:54 North Camp [GW541600],10:54
+Queenstown Road (Battersea),QRB,51.47496787553,-0.14667813927,107.0,113.0,119.0,12.0,104.0,97.0,7,2,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:25 Vauxhall [SW302400] | 10:34 Vauxhall -> 10:37 Queenstown Road (Battersea) [SW852300],10:37
+Winnersh Triangle,WTI,51.43674164165,-0.89133159806,105.0,113.0,120.0,15.0,91.0,91.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:39 Reading -> 10:46 Winnersh Triangle [SW823000],10:46
+East Croydon,ECR,51.37545380421,-0.0927796195,106.0,114.0,119.0,13.0,107.0,92.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:23 Clapham Junction -> 10:32 East Croydon [SN412500],10:32
+Farnham,FNH,51.21190464302,-0.79242710526,99.0,114.0,129.0,30.0,85.0,85.0,3,1,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:30 Woking -> 10:55 Farnham [SW102300],10:55
+Hove,HOV,50.83521635907,-0.17068731983,107.0,114.0,122.0,15.0,100.0,100.0,5,0,RAIL,120,09:20 Southampton Central -> 11:00 Hove [SN585600],11:00
+Theale,THE,51.43345158632,-1.07497297466,105.0,114.0,121.0,16.0,92.0,90.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:39 Reading -> 10:46 Theale [GW230700],10:46
+Upwey,UPW,50.64827169963,-2.46613807169,105.0,115.0,125.0,20.0,92.5,92.0,4,0,RAIL,119,09:25 Southampton Central -> 10:57 Upwey [SW185703],10:57
+Wandsworth Road,WWR,51.47021645666,-0.13851958529,110.0,115.0,120.0,10.0,111.0,96.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:30 Clapham Junction -> 10:36 Wandsworth Road [LO615700],10:36
+West Brompton,WBP,51.4870613526,-0.19559256132,107.0,115.0,123.0,16.0,101.0,90.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:23 Clapham Junction -> 10:30 West Brompton [LO498100],10:30
+Billingshurst,BIG,51.01520447652,-0.45030215378,108.0,116.0,123.0,15.0,101.0,101.0,5,1,RAIL,120,09:20 Southampton Central -> 10:22 Barnham [SN585600] | 10:34 Barnham -> 11:01 Billingshurst [SN130901],11:01
+London Charing Cross,CHX,51.50802739382,-0.12480210874,109.0,116.0,123.0,14.0,103.0,100.0,6,2,RAIL,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600] | 10:35 London Waterloo -> 10:36 London Waterloo East (walk) | 10:40 London Waterloo East -> 10:43 London Charing Cross [SE640900],10:43
+Putney,PUT,51.46130262948,-0.21647453579,109.0,116.0,123.0,14.0,101.5,97.0,6,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:32 Clapham Junction -> 10:37 Putney [SW872500],10:37
+Taplow,TAP,51.52356237911,-0.68137038281,107.0,116.0,128.0,21.0,92.5,91.0,4,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:33 Reading -> 10:49 Taplow [XR146700],10:49
+Winnersh,WNS,51.43028256048,-0.87685854477,108.0,116.0,123.0,15.0,94.0,94.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:39 Reading -> 10:49 Winnersh [SW823000],10:49
+Yeovil Junction,YVJ,50.92474836597,-2.61245650533,101.0,116.0,131.0,30.0,88.0,87.0,3,1,RAIL,120,09:11 Southampton Central -> 09:41 Salisbury [GW850200] | 09:47 Salisbury -> 10:39 Yeovil Junction [SW141700],10:39
+Clapham High Street,CLP,51.46548090559,-0.13252160579,112.0,117.0,122.0,10.0,113.0,98.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:30 Clapham Junction -> 10:38 Clapham High Street [LO615700],10:38
+Dilton Marsh,DMH,51.24898718332,-2.20791529093,104.0,117.0,128.0,24.0,85.0,83.0,3,1,RAIL,120,09:11 Southampton Central -> 10:26 Bradford-on-Avon [GW850200] | 10:47 Bradford-on-Avon -> 11:05 Dilton Marsh [GW840500],11:05
+Horsley,HSY,51.27934697957,-0.43540859645,102.0,117.0,132.0,30.0,88.0,88.0,3,2,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500] | 10:45 Guildford -> 10:58 Horsley [SW742800],10:58
+London Paddington,PAD,51.51599550289,-0.17617389915,105.0,117.0,124.0,19.0,91.0,90.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:19 Reading -> 10:46 London Paddington [GW442200],10:46
+Norbiton,NBT,51.41235765572,-0.28402495282,112.0,117.0,122.0,10.0,112.0,97.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:37 Norbiton [SW832100],10:37
+Richmond (London),RMD,51.46306062315,-0.30155834819,110.0,117.0,123.0,13.0,103.5,96.0,6,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:28 Clapham Junction -> 10:36 Richmond (London) [SW822500],10:36
+Wandsworth Town,WNT,51.46104779551,-0.1881254027,109.0,117.0,124.0,15.0,102.5,95.0,6,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:32 Clapham Junction -> 10:35 Wandsworth Town [SW872500],10:35
+Canary Wharf (Elizabeth line),CWX,51.5061,-0.01578,111.0,118.0,125.0,14.0,105.0,102.0,6,1,TRANSFER|TUBE,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600] | 10:35 London Waterloo -> 10:45 Canary Wharf (Elizabeth line) (transfer/tube),10:45
+Kensington (Olympia),KPA,51.49789881284,-0.21036406081,110.0,118.0,126.0,16.0,104.0,93.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:23 Clapham Junction -> 10:33 Kensington (Olympia) [LO498100],10:33
+London Bridge,LBG,51.50510890486,-0.0860882393,111.0,118.0,125.0,14.0,106.0,101.0,6,2,RAIL,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600] | 10:35 London Waterloo -> 10:36 London Waterloo East (walk) | 10:43 London Waterloo East -> 10:47 London Bridge [SE631200],10:47
+Tottenham Court Road (Elizabeth line),TCR,51.5163,-0.1306,113.0,118.0,125.0,12.0,107.0,104.0,7,1,TRANSFER|TUBE,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600] | 10:35 London Waterloo -> 10:47 Tottenham Court Road (Elizabeth line) (transfer/tube),10:47
+Wanborough,WAN,51.24452327629,-0.66758771292,103.0,118.0,133.0,30.0,89.0,89.0,3,2,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500] | 10:53 Guildford -> 10:59 Wanborough [SW772000],10:59
+Wargrave,WGV,51.49815916384,-0.87651663718,108.0,118.0,131.0,23.0,94.0,94.0,4,2,RAIL,117,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:33 Reading -> 10:39 Twyford [XR146700] | 10:45 Twyford -> 10:49 Wargrave [GW256000],10:49
+Bond Street (Elizabeth line),BDS,51.514,-0.15,114.0,119.0,125.0,11.0,110.0,107.0,7,1,TRANSFER|TUBE,120,09:00 Southampton Central -> 10:20 London Waterloo [SW122600] | 10:35 London Waterloo -> 10:50 Bond Street (Elizabeth line) (transfer/tube),10:50
+Brighton,BTN,50.82900477107,-0.14128028305,112.0,119.0,127.0,15.0,105.0,105.0,5,0,RAIL,120,09:20 Southampton Central -> 11:05 Brighton [SN585600],11:05
+Burnham (Berks),BNM,51.52350552292,-0.64637373865,110.0,119.0,129.0,19.0,97.0,94.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:33 Reading -> 10:52 Burnham (Berks) [XR146700],10:52
+Streatham Hill,SRH,51.43819274763,-0.12716003472,112.0,119.0,125.0,13.0,105.5,98.0,6,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:28 Clapham Junction -> 10:38 Streatham Hill [SN562700],10:38
+Swindon,SWI,51.56547233339,-1.78551115789,108.0,119.0,128.0,20.0,98.0,83.0,5,1,RAIL,120,09:15 Southampton Central -> 10:10 Reading [XC312000] | 10:25 Reading -> 10:53 Swindon [GW431900],10:53
+Effingham Junction,EFF,51.29149533536,-0.41996533957,105.0,120.0,135.0,30.0,91.0,91.0,3,2,RAIL,120,09:30 Southampton Central -> 10:20 Woking [SW180601] | 10:25 Woking -> 10:32 Guildford [SW162500] | 10:45 Guildford -> 11:01 Effingham Junction [SW742800],11:01
+Kingston,KNG,51.41275124586,-0.30116570895,115.0,120.0,125.0,10.0,115.0,100.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:21 Clapham Junction -> 10:40 Kingston [SW832100],10:40
+Shepherds Bush,SPB,51.50528471056,-0.21765403836,113.0,120.0,128.0,15.0,106.0,95.0,7,1,RAIL,120,09:00 Southampton Central -> 10:11 Clapham Junction [SW122600] | 10:23 Clapham Junction -> 10:35 Shepherds Bush [LO498100],10:35

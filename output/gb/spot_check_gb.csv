@@ -1,0 +1,11 @@
+station,crs,type,nre_arrive,nre_changes,model_depart,model_changes,arr_none,arr_from,arr_to,arr_both,diff_none,diff_from,diff_to,diff_both
+Cardiff Central,CDF,direct,11:46,0,09:11,0,11:46,11:46,11:46,11:46,0,0,0,0
+Penzance,PNZ,one change,15:03,1,09:15,1,15:03,15:03,15:03,15:03,0,0,0,0
+Manchester Piccadilly,MAN,cross-London,13:19,2,09:00,3,13:05,13:05,13:05,13:19,-14,-14,-14,0
+Norwich,NRW,cross-London,13:18,2,09:15,3,12:47,13:12,12:47,13:18,-31,-6,-31,0
+Newcastle,NCL,cross-London,14:09,2,09:00,3,14:01,14:01,14:01,14:09,-8,-8,-8,0
+Edinburgh,EDB,cross-London,15:38,2,09:00,3,15:34,15:34,15:34,15:38,-4,-4,-4,0
+Holyhead,HHD,three changes,15:40,3,09:15,3,15:40,15:40,15:40,15:40,0,0,0,0
+Inverness,INV,cross-London,20:08,2,09:30,2,20:08,20:08,20:08,20:08,0,0,0,0
+Fort William,FTW,long distance,22:06,3,10:15,5,22:06,22:06,22:06,22:06,0,0,0,0
+Thurso,THS,overnight,10:59+1,2,11:00,6,10:59+1,10:59+1,10:59+1,10:59+1,0,0,0,0

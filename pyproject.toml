@@ -1,0 +1,9 @@
+[project]
+name = "sou-rail-2h"
+version = "0.1.0"
+description = "Stations within 2 hours of Southampton Central by rail, from the GB rail timetable"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "polars>=2.2.0",
+]

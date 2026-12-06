@@ -1,0 +1,11 @@
+crs,type,nre_depart,nre_arrive,nre_changes,nre_route
+BMH,direct,09:06,09:53,0,direct
+BRI,direct,09:11,10:53,0,direct
+WAT,direct,09:00,10:20,0,direct
+DCH,direct,09:25,10:49,0,direct
+MAI,one change,09:15,10:46,1,Reading 10:10/10:33
+GTW,one change,09:00,10:49,1,Clapham Jn 10:11/10:23
+GLD,one change,09:30,10:32,1,Woking 10:20/10:25
+KGX,cross-London,09:00,10:53,2,Clapham Jn; Vauxhall 10:25; Tube 10:30-10:53
+MKC,cross-London,09:00,12:07,2,Waterloo 10:20; Tube 10:35-10:55 Euston; 11:19 Euston
+LUT,cross-London,09:00,11:40,2,Waterloo 10:20; Tube 10:35-11:01 St Pancras; 11:15 St Pancras
